@@ -1,0 +1,27 @@
+<svg
+  viewBox="0 0 800 600"
+  xmlns="[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)"
+>
+  <!-- Layer 1: Terreno (Sfondo) -->
+  <g id="layer-terreno">...</g>
+
+  <!-- Layer 2: Percorsi Pedonali -->
+  <g id="layer-percorsi">...</g>
+
+  <!-- Layer 3: Edifici del Campus -->
+  <g id="layer-edifici">...</g>
+   <svg viewBox="0 0 800 600" width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+   <svg viewBox="0 0 800 600" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+  <g id="layer-terreno">
+    <rect x="0" y="0" width="800" height="600" fill="#7ec850" />
+  </g>
+
+ // copia il resto della tuo codice svg
+ <!-- Inserisci qui sotto i layer dei percorsi e degli edifici sviluppati in precedenza -->
+ <g id="layer-percorsi">
+   <!-- ... -->
+ </g>
+ <g id="layer-edifici">
+   <!-- ... -->
+ </g>
+</svg>
