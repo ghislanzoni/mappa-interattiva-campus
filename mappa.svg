@@ -1,27 +1,56 @@
-<svg
-  viewBox="0 0 800 600"
-  xmlns="[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)"
->
-  <!-- Layer 1: Terreno (Sfondo) -->
-  <g id="layer-terreno">...</g>
-
-  <!-- Layer 2: Percorsi Pedonali -->
-  <g id="layer-percorsi">...</g>
-
-  <!-- Layer 3: Edifici del Campus -->
-  <g id="layer-edifici">...</g>
-   <svg viewBox="0 0 800 600" width="800" height="600" xmlns="http://www.w3.org/2000/svg">
-   <svg viewBox="0 0 800 600" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 800 600" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
   <g id="layer-terreno">
-    <rect x="0" y="0" width="800" height="600" fill="#7ec850" />
-  </g>
+      <rect x="0" y="0" width="800" height="600" fill="#7ec850" />
+    </g>
 
- // copia il resto della tuo codice svg
- <!-- Inserisci qui sotto i layer dei percorsi e degli edifici sviluppati in precedenza -->
- <g id="layer-percorsi">
-   <!-- ... -->
- </g>
- <g id="layer-edifici">
-   <!-- ... -->
- </g>
+    <g id="layer-percorsi">
+      <rect id="percorso-orizzontale" x="50" y="270" width="700" height="60" fill="#d1d5db" rx="4" />
+      <rect id="percorso-est" x="570" y="80" width="50" height="440" fill="#d1d5db" rx="4" />
+      <rect id="percorso-ovest" x="180" y="80" width="50" height="440" fill="#d1d5db" rx="4" />
+    </g>
+    
+    <!-- Aggiunta degli eventi onclick collegati a JavaScript -->
+    <g id="layer-edifici">
+      <g id="edificio-uffici" onclick="selezionaDaMappa('edificio-uffici')">
+        <rect x="70" y="80" width="100" height="140" fill="#1e3a8a" rx="6" />
+        <text x="120" y="150" class="label">Uffici</text>
+      </g>
+
+      <g id="edificio-aule" onclick="selezionaDaMappa('edificio-aule')">
+        <rect x="70" y="380" width="100" height="140" fill="#2563eb" rx="6" />
+        <text x="120" y="450" class="label">Aule</text>
+      </g>
+
+      <g id="edificio-laboratori" onclick="selezionaDaMappa('edificio-laboratori')">
+        <rect x="630" y="80" width="100" height="140" fill="#7c3aed" rx="6" />
+        <text x="680" y="150" class="label">Laboratori</text>
+      </g>
+
+      <g id="edificio-mensa" onclick="selezionaDaMappa('edificio-mensa')">
+        <rect x="240" y="180" width="140" height="80" fill="#ea580c" rx="6" />
+        <text x="310" y="220" class="label">Mensa</text>
+      </g>
+
+      <g id="edificio-palestra" onclick="selezionaDaMappa('edificio-palestra')">
+        <rect x="630" y="380" width="100" height="140" fill="#dc2626" rx="6" />
+        <text x="680" y="450" class="label">Palestra</text>
+      </g>
+
+      <g id="edificio-biblioteca" onclick="selezionaDaMappa('edificio-biblioteca')">
+        <rect x="240" y="360" width="140" height="80" fill="#dc2626" rx="6" />
+        <text x="310" y="400" class="label">Biblioteca</text>
+      </g>
+    <!-- NUOVO LAYER SNODI STRADALI E DI ACCESSO  -->
+    <g id="layer-snodi">
+      <!-- Snodi di accesso ortogonali agli edifici -->
+      <circle id="snodo-uffici" cx="205" cy="150" r="4" fill="#dc2626" />
+      <circle id="snodo-aule" cx="205" cy="430" r="4" fill="#dc2626" />
+      <circle id="snodo-mensa" cx="310" cy="300" r="4" fill="#dc2626" />
+
+       <!-- Snodi situati agli incroci stradali principali -->
+       <circle id="snodo-incrocio-ovest" cx="205" cy="300" r="4" fill="#0284c7" />
+       <circle id="snodo-incrocio-est" cx="595" cy="300" r="4" fill="#0284c7" />
+    </g>
+    
+  
 </svg>

@@ -1,0 +1,14 @@
+{
+  "edificio-uffici": {
+    "snodo-uffici": 30
+  },
+  "snodo-uffici": {
+    "edificio-uffici": 30,
+    "snodo-incrocio-ovest": 100
+  },
+  "snodo-incrocio-ovest": {
+    "snodo-uffici": 100,
+    "snodo-aule": 100,
+    "snodo-mensa": 100
+  }
+}

@@ -1,17 +1,18 @@
 <!DOCTYPE html>
 <html lang="it">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mappa Campus Interattiva - Lezione 2</title>
+  <title>Calcolo Percorso Campus</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
 
-  <h1>🗺️ Mappa del Campus Interattiva</h1>
-  <!-- inserisci nuovo div "controls" -->
+<body>
+  <h1>🗺️ Calcolo Percorso Campus</h1>
+
   <div class="controls">
-   <select id="select-da" onchange="aggiornaEvidenziazione()">
+    <select id="select-da" onchange="aggiornaEvidenziazione()">
       <option value="">-- Partenza --</option>
     </select>
 
@@ -19,50 +20,8 @@
       <option value="">-- Destinazione --</option>
     </select>
   </div>
-  <svg viewBox="0 0 800 600" width="800" height="600" xmlns="http://www.w3.org/2000/svg">
 
-    <g id="layer-terreno">
-      <rect x="0" y="0" width="800" height="600" fill="#7ec850" />
-    </g>
+  <div id="mappa-container"></div>
 
-    <g id="layer-percorsi">
-      <rect x="50" y="270" width="700" height="60" fill="#d1d5db" rx="4" />
-      <rect x="180" y="80" width="50" height="440" fill="#d1d5db" rx="4" />
-      <rect x="570" y="80" width="50" height="440" fill="#d1d5db" rx="4" />
-    </g>
-
-    <!-- Aggiunta degli eventi onclick collegati a JavaScript -->
-    <g id="layer-edifici">
-      <g id="edificio-uffici" onclick="selezionaDaMappa('edificio-uffici')">
-        <rect x="70" y="80" width="100" height="140" fill="#1e3a8a" rx="6" />
-        <text x="120" y="150" class="label">Uffici</text>
-      </g>
-
-      <g id="edificio-aule" onclick="selezionaDaMappa('edificio-aule')">
-        <rect x="70" y="380" width="100" height="140" fill="#2563eb" rx="6" />
-        <text x="120" y="450" class="label">Aule</text>
-      </g>
-
-      <g id="edificio-laboratori" onclick="selezionaDaMappa('edificio-laboratori')">
-        <rect x="630" y="80" width="100" height="140" fill="#7c3aed" rx="6" />
-        <text x="680" y="150" class="label">Laboratori</text>
-      </g>
-
-      <g id="edificio-mensa" onclick="selezionaDaMappa('edificio-mensa')">
-        <rect x="240" y="180" width="140" height="80" fill="#ea580c" rx="6" />
-        <text x="310" y="220" class="label">Mensa</text>
-      </g>
-
-      <g id="edificio-palestra" onclick="selezionaDaMappa('edificio-palestra')">
-        <rect x="630" y="380" width="100" height="140" fill="#dc2626" rx="6" />
-        <text x="680" y="450" class="label">Palestra</text>
-      </g>
-    </g>
-
-  </svg>
-
-  <!-- Collegamento al file JavaScript esterno -->
   <script src="script.js"></script>
-
 </body>
-</html>
