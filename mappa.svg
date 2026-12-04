@@ -50,6 +50,7 @@
        <!-- Snodi situati agli incroci stradali principali -->
        <circle id="snodo-incrocio-ovest" cx="205" cy="300" r="4" fill="#0284c7" />
        <circle id="snodo-incrocio-est" cx="595" cy="300" r="4" fill="#0284c7" />
+
     </g>
     
   
